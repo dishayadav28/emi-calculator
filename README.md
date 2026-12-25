@@ -17,3 +17,5 @@ P = amount, r = annual rate / 12 / 100, n = months. At 0%, EMI = P / n.
 
 ## Assumptions
 Fixed rate, monthly repayments, no fees or prepayments.
+
+![Loan EMI calculator UI](emi-ui.png)
